@@ -1,5 +1,3 @@
-# Attribute System Architecture
-
 ```mermaid
 classDiagram
     %% Core Attribute Classes
